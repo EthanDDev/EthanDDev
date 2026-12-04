@@ -1,25 +1,48 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Full stack engineer. Laravel · Angular · Kubernetes (CKA) — Bristol, UK" src="assets/banner-light.png" width="100%">
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.png">
+  <img alt="About" src="assets/section-about-light.png" width="100%">
+</picture>
 
-<h1>Hi, I'm Ethan 👋</h1>  
+I'm Ethan, a full stack engineer with four years building web and mobile apps for insurance, tax, payments and SaaS companies. At home I run a four-node Kubernetes cluster, and I take on a small number of websites for independent businesses.
 
-<h2>Contact</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-now-dark.png">
+  <img alt="Now" src="assets/section-now-light.png" width="100%">
+</picture>
 
-[LinkedIn-Ethan Donovan](https://www.linkedin.com/in/ethan-donovan-5251081ab/) &nbsp;&nbsp;&nbsp;&nbsp; ethandonovan111@hotmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Work GitLab](https://gitlab.com/EthanD123) &nbsp;&nbsp;&nbsp;&nbsp; [Personal Gitlab](https://gitlab.com/SoberBluee)
+- Passed the Certified Kubernetes Administrator exam (Nov 2026)
+- Provisioning my homelab's VMs with Terraform
+- Learning AWS architecture
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ![Work GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-![Personal GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.png">
+  <img alt="Stack" src="assets/section-stack-light.png" width="100%">
+</picture>
 
-<!--
-**SoberBluee/SoberBluee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+  <img alt="Languages: PHP, TypeScript, JavaScript, Go, SQL, Bash. Frameworks: Laravel, Angular, React, Next.js, React Native. Infrastructure: Kubernetes, Docker, Proxmox, ArgoCD, GitHub Actions, AWS. Data: MySQL, PostgreSQL, Redis" src="assets/stack-light.png" width="100%">
+</picture>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-elsewhere-dark.png">
+  <img alt="Elsewhere" src="assets/section-elsewhere-light.png" width="100%">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://ethanddev.github.io"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.png">
+  <img alt="Portfolio" src="assets/link-portfolio-light.png" height="32">
+</picture></a>
+<a href="https://www.linkedin.com/in/ethan-donovan-5251081ab/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.png">
+  <img alt="LinkedIn" src="assets/link-linkedin-light.png" height="32">
+</picture></a>
+<a href="mailto:you@example.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.png">
+  <img alt="Email" src="assets/link-email-light.png" height="32">
+</picture></a>
