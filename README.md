@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Full stack engineer. Laravel · Angular · Kubernetes (CKA) — Bristol, UK" src="assets/banner-light.png" width="100%">
+  <img alt="Full stack engineer. Laravel · Angular · Kubernetes (CKA) — Bristol, UK. ethandonovan.dev" src="assets/banner-light.png" width="100%">
 </picture>
 
 <picture>
